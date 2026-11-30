@@ -67,3 +67,7 @@ python3 -m venv .venv
 单阶段入口：`main.py --stage features`、`--stage train`、`--stage report`；`--stage all`为整合入口。macOS单独训练须像run_research.sh一样设置DYLD_LIBRARY_PATH。配置在`configs/config.yaml`和`configs/training.yaml`。
 
 修改参数、交易阈值或数据版本后应另存结果，并标明探索性质；本次作品集完成不等于策略适合实盘交易。
+
+## 从预测到决策
+
+[决策实验报告](reports/decisions/RESULTS.md)包含随机择时检验、共享资金账户的 CVaR 配仓，以及 8/16/24 小时的动态退出决策。风险预算、历史对照和 2026 年 9–11 月留出检验的定义见[实验方案](reports/decisions/PROTOCOL.md)。

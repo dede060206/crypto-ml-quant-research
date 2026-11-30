@@ -1,0 +1,34 @@
+{
+  "cvar": {
+    "days": 1338,
+    "total_return": -0.04083869035853749,
+    "daily_drawdown": -0.0543521597320199,
+    "daily_es95": 0.003248238373352496,
+    "mean_entry_exposure": 0.016094233225597908,
+    "trades": 315
+  },
+  "fixed": {
+    "days": 1338,
+    "total_return": -0.07492186124446454,
+    "daily_drawdown": -0.14502469393390516,
+    "daily_es95": 0.009779367420778373,
+    "mean_entry_exposure": 0.06539611360239163,
+    "trades": 875
+  },
+  "mdp": {
+    "days": 1338,
+    "total_return": -0.17789276286034617,
+    "daily_drawdown": -0.20700075274689655,
+    "daily_es95": 0.008086827668086456,
+    "mean_entry_exposure": 0.06539611360239163,
+    "trades": 875
+  },
+  "cash": {
+    "days": 1338,
+    "total_return": 0.0,
+    "daily_drawdown": 0.0,
+    "daily_es95": 0.0,
+    "mean_entry_exposure": 0.0,
+    "trades": 0
+  }
+}

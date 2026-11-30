@@ -121,3 +121,7 @@ python3 -m venv .venv
 Individual stages can be run with `main.py --stage features`, `--stage train` or `--stage report`. On macOS, XGBoost requires `libomp` (see the [XGBoost installation guide](https://xgboost.readthedocs.io/en/stable/install.html)). Pinned dependencies are in `requirements-lock.txt`.
 
 This project is a research exercise. It is not a trading recommendation and the strategy is not suitable for live trading.
+
+## From forecasts to decisions
+
+The [decision experiments](reports/decisions/RESULTS.md) test the original winner against random timing and compare a shared-capital CVaR allocator and a finite-horizon exit policy with matched daily entries. The [protocol](reports/decisions/PROTOCOL.md) specifies the reserved September–November 2026 evaluation.
