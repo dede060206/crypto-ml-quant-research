@@ -1,0 +1,17 @@
+{
+  "offsets": 5108,
+  "sol_observed_return": 0.03872520875840788,
+  "sol_percentile": 0.7750587314017228,
+  "core": {
+    "count": 12,
+    "observed_max": 0.03872520875840788,
+    "prob_any_profit": 0.8484729835552075,
+    "prob_match_observed_max": 0.6041503523884103
+  },
+  "extended": {
+    "count": 33,
+    "observed_max": 0.03872520875840788,
+    "prob_any_profit": 0.9156225528582616,
+    "prob_match_observed_max": 0.7186765857478465
+  }
+}
